@@ -18,6 +18,11 @@ Compartilho conhecimento no TikTok como [Dhef.dev](https://www.tiktok.com/@dhefe
   </a>
 </p>
 
+<!-- GIF do Matrix abaixo dos ícones -->
+<div align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZqZzZ5eW9xZ3Z6eW5xZ3Z6eW5xZ3Z6eW5xZ3Z6eW5xJmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKSjRrfIPjeiVyM/giphy.gif" alt="Matrix Code GIF" width="100%" />
+</div>
+
 ## `> ./status👽`
 
 <div align="center">
